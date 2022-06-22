@@ -10,7 +10,7 @@ SELECT ?s ?name ?ageFrom ?ageTo ?system
 WHERE {
 	?s rdf:type :HASDNode .
 	filter not exists {?s :followsTo ?o } .
-  ?s :name ?name .
+        ?s :name ?name .
 	?s :ageFrom ?ageFrom .
 	?s :ageTo ?ageTo .
 	?s :system ?system .
