@@ -11,4 +11,6 @@ WHERE {
 	?s :ageFrom ?ageFrom .
 	?s :ageTo ?ageTo .
 	?s :system ?system .
- }```
+ }
+
+### Найти все блоки без причины
