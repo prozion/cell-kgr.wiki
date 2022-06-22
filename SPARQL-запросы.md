@@ -17,8 +17,8 @@ WHERE {
 
 ### Найти все блоки без причины:
 
-<pre>
-prefix : \<https://purl.org/agingontology/hasd#\>
+```
+prefix : <https://purl.org/agingontology/hasd#>
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 
 SELECT ?o ?name ?ageFrom ?ageTo ?system
@@ -30,7 +30,7 @@ WHERE {
 	?o :ageTo ?ageTo .
 	?o :system ?system .
  }
-</pre>
+```
 
 
 ### Как такой запрос выглядит в редакторе [[Protege]]
