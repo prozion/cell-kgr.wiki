@@ -1,6 +1,7 @@
 ### Найти все блоки без следствия
 
-```prefix : <https://purl.org/agingontology/hasd#>
+<pre>
+prefix : <https://purl.org/agingontology/hasd#>
 prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 
 SELECT ?s ?name ?ageFrom ?ageTo ?system
@@ -12,5 +13,6 @@ WHERE {
 	?s :ageTo ?ageTo .
 	?s :system ?system .
  }
+</pre>
 
 ### Найти все блоки без причины
