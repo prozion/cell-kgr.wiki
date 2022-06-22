@@ -1,4 +1,4 @@
-### Найти все блоки без следствия
+### Найти все блоки без следствия:
 
 <pre>
 prefix : <https://purl.org/agingontology/hasd#>
@@ -15,4 +15,24 @@ WHERE {
  }
 </pre>
 
-### Найти все блоки без причины
+### Найти все блоки без причины:
+
+<pre>
+prefix : <https://purl.org/agingontology/hasd#>
+prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+SELECT ?o ?name ?ageFrom ?ageTo ?system
+WHERE {
+	?o rdf:type :HASDNode .
+	filter not exists {?s :followsTo ?o } .
+	?o :name ?name .
+	?o :ageFrom ?ageFrom .
+	?o :ageTo ?ageTo .
+	?o :system ?system .
+ }
+</pre>
+
+
+### Как такой запрос выглядит в редакторе [[Protege]]
+![protege1](https://user-images.githubusercontent.com/443224/175043008-3de6d99e-ae2c-458e-a566-3e2b5a1081a9.png)
+
